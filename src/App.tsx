@@ -1,6 +1,6 @@
 import { useState, useEffect } from 'react'
 import { motion, AnimatePresence } from 'framer-motion'
-import { ChevronLeft, ChevronRight, Building, Clock, DollarSign, AlertTriangle, TrendingUp, Users, Target, Layers, Zap, Globe, BookOpen, ShieldCheck, Award, ExternalLink } from 'lucide-react'
+import { ChevronLeft, ChevronRight, Building, Clock, DollarSign, AlertTriangle, TrendingUp, Users, Target, Layers, Zap, Globe, BookOpen, Award, ExternalLink } from 'lucide-react'
 import './App.css'
 
 const slides = [
